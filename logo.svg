@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 108 108" role="img" aria-label="Capital Life">
+  <!-- Logo do Capital Life: um visto com uma órbita em volta, na linguagem da logo do Athena.
+       Quadro de 108 x 108 (o do ícone adaptativo do Android): #fundo é a camada de trás e #emblema a da frente,
+       que cabe inteira no círculo central de 66 unidades (zona segura). -->
+  <defs>
+    <radialGradient id="cl-fundo" cx="54" cy="54" r="80" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#4C1D95"/>
+      <stop offset=".5" stop-color="#1E1B4B"/>
+      <stop offset="1" stop-color="#05030F"/>
+    </radialGradient>
+    <radialGradient id="cl-brilho" cx="54" cy="54" r="40" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#8B5CF6" stop-opacity=".55"/>
+      <stop offset="1" stop-color="#8B5CF6" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="cl-orbita" x1="26" y1="72" x2="82" y2="36" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#60A5FA"/>
+      <stop offset="1" stop-color="#C084FC"/>
+    </linearGradient>
+    <linearGradient id="cl-visto" x1="38" y1="42" x2="70" y2="68" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#FFFFFF"/>
+      <stop offset="1" stop-color="#E4DCFF"/>
+    </linearGradient>
+  </defs>
+  <g id="fundo">
+    <rect width="108" height="108" fill="url(#cl-fundo)"/>
+    <circle cx="54" cy="54" r="40" fill="url(#cl-brilho)"/>
+    <path fill="#fff" fill-opacity=".9" d="M14,15h2v2h-2z M88,12h1.6v1.6h-1.6z M97,31h1.6v1.6h-1.6z M9,68h1.6v1.6h-1.6z M21,93h2v2h-2z M93,95h2v2h-2z M61,7h1.4v1.4h-1.4z M7,41h1.4v1.4h-1.4z M84,82h1.4v1.4h-1.4z M33,101h1.4v1.4h-1.4z M101,64h1.4v1.4h-1.4z M43,11h1.4v1.4h-1.4z M26,27h1.2v1.2h-1.2z M78,24h1.2v1.2h-1.2z M70,99h1.2v1.2h-1.2z"/>
+  </g>
+  <g id="emblema" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path stroke="url(#cl-orbita)" stroke-width="3" d="M77.75,35.75 A30,19 -35 1 1 69.07,31.16"/>
+    <path stroke="url(#cl-visto)" stroke-width="9.5" d="M38.5,55 L49,65.5 L69.5,43"/>
+    <circle cx="74" cy="32.83" r="3.8" fill="#F0ABFC"/>
+  </g>
+</svg>
